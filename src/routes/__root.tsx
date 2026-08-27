@@ -82,7 +82,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:title", content: "Beatriz Moura Arquitetura" },
       { property: "og:description", content: "Arquitetura de alto padrão e interiores autorais." },
       { property: "og:type", content: "website" },
+
+        // 👇 IMAGEM DA PRÉVIA DO LINK
+      { property: "og:image", content: "https://arquitetabeatrizmoura.netlify.app/logo.png" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: "https://arquitetabeatrizmoura.netlify.app/logo.png" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
