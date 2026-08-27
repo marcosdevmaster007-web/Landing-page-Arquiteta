@@ -254,7 +254,7 @@ function Index() {
                 alt="Retrato da arquiteta Beatriz Moura"
                 width={800}
                 height={1000}
-                className="h-full w-full object-cover grayscale transition-all duration-700 hover:grayscale-0"
+                className="h-full w-full object-cover transition-all duration-700"
               />
             </div>
           </div>
